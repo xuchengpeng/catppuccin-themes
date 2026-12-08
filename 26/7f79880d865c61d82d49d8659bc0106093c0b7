@@ -1,0 +1,14 @@
+catppuccin-themes.el
+  h_76dde7977e1f21 419-444
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "10.40.1",
+  "base_commit_sha": "267f79880d865c61d82d49d8659bc0106093c0b7",
+  "prompts": {},
+  "humans": {
+    "h_76dde7977e1f21": {
+      "author": "xuchengpeng <chuckxcp@qq.com>"
+    }
+  }
+}
