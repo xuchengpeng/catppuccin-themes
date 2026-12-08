@@ -538,7 +538,7 @@
             `(org-level-6 ((t :inherit outline-6)))
             `(org-level-7 ((t :inherit outline-7)))
             `(org-level-8 ((t :inherit outline-8)))
-            `(org-link ((t :foreground ,teal :underline t)))
+            `(org-link ((t :foreground ,blue :underline t)))
             '(org-list-dt ((t :inherit bold)))
             `(org-macro ((t :foreground ,mauve)))
             `(org-meta-line ((t :foreground ,overlay2)))
