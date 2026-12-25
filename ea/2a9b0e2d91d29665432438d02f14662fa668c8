@@ -1,0 +1,46 @@
+catppuccin-themes.el
+  s_f7899bef8ab5c8::t_ef64214997e3d6 2,4-5,7,10-11,17-270,273-276,278-283
+  s_f7899bef8ab5c8::t_28b306c480fe81 3
+  s_f7899bef8ab5c8::t_1571bae83dc567 284
+  h_76dde7977e1f21 286,288-322
+catppuccin-mocha-theme.el
+  s_f7899bef8ab5c8::t_ca7cb9f0530452 5,7-8
+  s_f7899bef8ab5c8::t_835e39880d9534 9,35-39,41-55
+catppuccin-latte-theme.el
+  s_f7899bef8ab5c8::t_74d25d0db4540c 5,7-8
+  s_f7899bef8ab5c8::t_41d81f76bca924 9,35-39,41-55
+catppuccin-frappe-theme.el
+  s_f7899bef8ab5c8::t_33ca89e70248d8 5,7-8
+  s_f7899bef8ab5c8::t_71d7675aae2864 9,35-39,41-55
+catppuccin-macchiato-theme.el
+  s_f7899bef8ab5c8::t_9e33bedc394218 5,7-8
+  s_f7899bef8ab5c8::t_8b20650ee6562c 9,35-39,41-55
+README.md
+  s_f7899bef8ab5c8::t_097bf81c6ab4a1 8,23-33
+  s_f7899bef8ab5c8::t_f5615462c8b842 39
+  s_f7899bef8ab5c8::t_195d55d2b14e26 15-17,20-22
+  s_f7899bef8ab5c8::t_86f8d4abc19cc3 14
+  s_f7899bef8ab5c8::t_b4f89fd6357485 48
+  s_f7899bef8ab5c8::t_fe205c8e12b31f 34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "10.90.1",
+  "base_commit_sha": "ea2a9b0e2d91d29665432438d02f14662fa668c8",
+  "prompts": {},
+  "humans": {
+    "h_76dde7977e1f21": {
+      "author": "xuchengpeng <chuckxcp@qq.com>"
+    }
+  },
+  "sessions": {
+    "s_f7899bef8ab5c8": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d5556ba6effea9XQu36Jkh7AOV",
+        "model": "DeepSeek-V4.1-Flash"
+      },
+      "human_author": "xuchengpeng <chuckxcp@qq.com>"
+    }
+  }
+}
