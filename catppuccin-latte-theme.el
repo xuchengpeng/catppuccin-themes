@@ -2,15 +2,11 @@
 ;;; Commentary:
 ;;; Code:
 
-(eval-and-compile
-  (unless (and (fboundp 'require-theme)
-               load-file-name
-               (equal (file-name-directory load-file-name)
-                      (expand-file-name "themes/" data-directory))
-               (require-theme 'catppuccin-themes t))
-    (require 'catppuccin-themes))
+(require 'catppuccin-themes)
 
-  (defvar catppuccin-latte-palette
+(defconst catppuccin-latte-palette
+  (modus-themes-generate-palette
+   (catppuccin-themes-generate-palette
     '((rosewater "#dc8a78")
       (flamingo "#dd7878")
       (pink "#ea76cb")
@@ -36,19 +32,27 @@
       (surface0 "#ccd0da")
       (base "#eff1f5")
       (mantle "#e6e9ef")
-      (crust "#dce0e8")
-      ;; extended
-      (cursor-line "#e3e4e8") ; base darken 5%
-      (bg-added "#b2d9aa") ; green lighten 60%
-      (bg-added-refine "#8cc67f") ; green lighten 40%
-      (bg-changed "#a4c1fb") ; blue lighten 60%
-      (bg-changed-refine "#78a3f9") ; blue lighten 40%
-      (bg-removed "#ed9faf") ; red lighten 60%
-      (bg-removed-refine "#e36f88") ; red lighten 40%
-      )
-    "Catppuccin latte base colors.")
+      (crust "#dce0e8")))
+   nil
+   nil
+   catppuccin-themes-palette-common)
+  "Catppuccin latte palette.")
 
-  (catppuccin-themes-define-theme catppuccin-latte light "Catppuccin latte"))
+(defcustom catppuccin-latte-palette-overrides nil
+  "Overrides for `catppuccin-latte-palette'."
+  :group 'catppuccin-themes
+  :type '(repeat (list symbol (choice symbol string)))
+  :link '(info-link "(modus-themes) Palette overrides"))
+
+(modus-themes-theme
+ 'catppuccin-latte
+ 'catppuccin-themes
+ "Catppuccin latte"
+ 'light
+ 'catppuccin-latte-palette
+ nil
+ 'catppuccin-latte-palette-overrides
+ 'catppuccin-themes-custom-faces)
 
 (provide 'catppuccin-latte-theme)
 ;;; catppuccin-latte-theme.el ends here

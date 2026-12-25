@@ -2,15 +2,11 @@
 ;;; Commentary:
 ;;; Code:
 
-(eval-and-compile
-  (unless (and (fboundp 'require-theme)
-               load-file-name
-               (equal (file-name-directory load-file-name)
-                      (expand-file-name "themes/" data-directory))
-               (require-theme 'catppuccin-themes t))
-    (require 'catppuccin-themes))
+(require 'catppuccin-themes)
 
-  (defvar catppuccin-frappe-palette
+(defconst catppuccin-frappe-palette
+  (modus-themes-generate-palette
+   (catppuccin-themes-generate-palette
     '((rosewater "#f2d5cf")
       (flamingo "#eebebe")
       (pink "#f4b8e4")
@@ -36,19 +32,27 @@
       (surface0 "#414559")
       (base "#303446")
       (mantle "#292c3c")
-      (crust "#232634")
-      ;; extended
-      (cursor-line "#3a3e4f") ; base lighten 5%
-      (bg-added "#425336") ; green darken 60%
-      (bg-added-refine "#637d52") ; green darken 40%
-      (bg-changed "#38445f") ; blue darken 60%
-      (bg-changed-refine "#54658e") ; blue darken 40%
-      (bg-removed "#5c3434") ; red darken 60%
-      (bg-removed-refine "#8a4d4f") ; red darken 40%
-      )
-    "Catppuccin frappe base colors.")
+      (crust "#232634")))
+   nil
+   nil
+   catppuccin-themes-palette-common)
+  "Catppuccin frappe palette.")
 
-  (catppuccin-themes-define-theme catppuccin-frappe dark "Catppuccin frappe"))
+(defcustom catppuccin-frappe-palette-overrides nil
+  "Overrides for `catppuccin-frappe-palette'."
+  :group 'catppuccin-themes
+  :type '(repeat (list symbol (choice symbol string)))
+  :link '(info-link "(modus-themes) Palette overrides"))
+
+(modus-themes-theme
+ 'catppuccin-frappe
+ 'catppuccin-themes
+ "Catppuccin frappe"
+ 'dark
+ 'catppuccin-frappe-palette
+ nil
+ 'catppuccin-frappe-palette-overrides
+ 'catppuccin-themes-custom-faces)
 
 (provide 'catppuccin-frappe-theme)
 ;;; catppuccin-frappe-theme.el ends here

@@ -2,15 +2,11 @@
 ;;; Commentary:
 ;;; Code:
 
-(eval-and-compile
-  (unless (and (fboundp 'require-theme)
-               load-file-name
-               (equal (file-name-directory load-file-name)
-                      (expand-file-name "themes/" data-directory))
-               (require-theme 'catppuccin-themes t))
-    (require 'catppuccin-themes))
+(require 'catppuccin-themes)
 
-  (defvar catppuccin-macchiato-palette
+(defconst catppuccin-macchiato-palette
+  (modus-themes-generate-palette
+   (catppuccin-themes-generate-palette
     '((rosewater "#f4dbd6")
       (flamingo "#f0c6c6")
       (pink "#f5bde6")
@@ -36,19 +32,27 @@
       (surface0 "#363a4f")
       (base "#24273a")
       (mantle "#1e2030")
-      (crust "#181926")
-      ;; extended
-      (cursor-line "#2e3143") ; base lighten 5%
-      (bg-added "#42573b") ; green darken 60%
-      (bg-added-refine "#638259") ; green darken 40%
-      (bg-changed "#374561") ; blue darken 60%
-      (bg-changed-refine "#526792") ; blue darken 40%
-      (bg-removed "#5e363c") ; red darken 60%
-      (bg-removed-refine "#8e515a") ; red darken 40%
-      )
-    "Catppuccin macchiato base colors.")
+      (crust "#181926")))
+   nil
+   nil
+   catppuccin-themes-palette-common)
+  "Catppuccin macchiato palette.")
 
-  (catppuccin-themes-define-theme catppuccin-macchiato dark "Catppuccin macchiato"))
+(defcustom catppuccin-macchiato-palette-overrides nil
+  "Overrides for `catppuccin-macchiato-palette'."
+  :group 'catppuccin-themes
+  :type '(repeat (list symbol (choice symbol string)))
+  :link '(info-link "(modus-themes) Palette overrides"))
+
+(modus-themes-theme
+ 'catppuccin-macchiato
+ 'catppuccin-themes
+ "Catppuccin macchiato"
+ 'dark
+ 'catppuccin-macchiato-palette
+ nil
+ 'catppuccin-macchiato-palette-overrides
+ 'catppuccin-themes-custom-faces)
 
 (provide 'catppuccin-macchiato-theme)
 ;;; catppuccin-macchiato-theme.el ends here

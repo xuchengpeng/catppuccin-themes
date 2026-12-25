@@ -2,15 +2,11 @@
 ;;; Commentary:
 ;;; Code:
 
-(eval-and-compile
-  (unless (and (fboundp 'require-theme)
-               load-file-name
-               (equal (file-name-directory load-file-name)
-                      (expand-file-name "themes/" data-directory))
-               (require-theme 'catppuccin-themes t))
-    (require 'catppuccin-themes))
+(require 'catppuccin-themes)
 
-  (defvar catppuccin-mocha-palette
+(defconst catppuccin-mocha-palette
+  (modus-themes-generate-palette
+   (catppuccin-themes-generate-palette
     '((rosewater "#f5e0dc")
       (flamingo "#f2cdcd")
       (pink "#f5c2e7")
@@ -36,19 +32,27 @@
       (surface0 "#313244")
       (base "#1e1e2e")
       (mantle "#181825")
-      (crust "#11111b")
-      ;; extended
-      (cursor-line "#292938") ; base lighten 5%
-      (bg-added "#425a40") ; green darken 60%
-      (bg-added-refine "#638860") ; green darken 40%
-      (bg-changed "#364864") ; blue darken 60%
-      (bg-changed-refine "#526c95") ; blue darken 40%
-      (bg-removed "#613743") ; red darken 60%
-      (bg-removed-refine "#915364") ; red darken 40%
-      )
-    "Catppuccin mocha base colors.")
+      (crust "#11111b")))
+   nil
+   nil
+   catppuccin-themes-palette-common)
+  "Catppuccin mocha palette.")
 
-  (catppuccin-themes-define-theme catppuccin-mocha dark "Catppuccin mocha"))
+(defcustom catppuccin-mocha-palette-overrides nil
+  "Overrides for `catppuccin-mocha-palette'."
+  :group 'catppuccin-themes
+  :type '(repeat (list symbol (choice symbol string)))
+  :link '(info-link "(modus-themes) Palette overrides"))
+
+(modus-themes-theme
+ 'catppuccin-mocha
+ 'catppuccin-themes
+ "Catppuccin mocha"
+ 'dark
+ 'catppuccin-mocha-palette
+ nil
+ 'catppuccin-mocha-palette-overrides
+ 'catppuccin-themes-custom-faces)
 
 (provide 'catppuccin-mocha-theme)
 ;;; catppuccin-mocha-theme.el ends here
