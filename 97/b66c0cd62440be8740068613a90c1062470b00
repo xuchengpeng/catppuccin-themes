@@ -1,0 +1,46 @@
+catppuccin-themes.el
+  h_76dde7977e1f21 273-276,278-281
+  s_f7899bef8ab5c8::t_ef64214997e3d6 2,4-5,7,10-11,17-268,284,286,289-291,293-296,299-300,303-305,307-312,314-315,317-320,322
+  s_f7899bef8ab5c8::t_28b306c480fe81 3
+  s_f7899bef8ab5c8::t_2169740106a12a 269-270,282-283,288,292,297-298,301-302,306,313,316,321
+catppuccin-latte-theme.el
+  s_f7899bef8ab5c8::t_74d25d0db4540c 5
+  s_f7899bef8ab5c8::t_544c59c9b3b33a 7-9,35-39,41-55
+README.md
+  s_f7899bef8ab5c8::t_097bf81c6ab4a1 8,23-33
+  s_f7899bef8ab5c8::t_86f8d4abc19cc3 14
+  s_f7899bef8ab5c8::t_fe205c8e12b31f 34
+  s_f7899bef8ab5c8::t_f5615462c8b842 39
+  s_f7899bef8ab5c8::t_b4f89fd6357485 48
+  s_f7899bef8ab5c8::t_195d55d2b14e26 15-17,20-22
+catppuccin-mocha-theme.el
+  s_f7899bef8ab5c8::t_ca7cb9f0530452 5
+  s_f7899bef8ab5c8::t_881b02f52b1b58 7-9,35-39,41-55
+catppuccin-frappe-theme.el
+  s_f7899bef8ab5c8::t_33ca89e70248d8 5
+  s_f7899bef8ab5c8::t_a424d0c12871cc 7-9,35-39,41-55
+catppuccin-macchiato-theme.el
+  s_f7899bef8ab5c8::t_9e33bedc394218 5
+  s_f7899bef8ab5c8::t_588376013474ed 7-9,35-39,41-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "10.90.1",
+  "base_commit_sha": "97b66c0cd62440be8740068613a90c1062470b00",
+  "prompts": {},
+  "humans": {
+    "h_76dde7977e1f21": {
+      "author": "xuchengpeng <chuckxcp@qq.com>"
+    }
+  },
+  "sessions": {
+    "s_f7899bef8ab5c8": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d5556ba6effea9XQu36Jkh7AOV",
+        "model": "DeepSeek-V4.1-Flash"
+      },
+      "human_author": "xuchengpeng <chuckxcp@qq.com>"
+    }
+  }
+}
