@@ -1,0 +1,19 @@
+catppuccin-themes.el
+  s_f7899bef8ab5c8::t_ffeb06e5ad7c7c 238,245,249-250,254-255
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "10.90.1",
+  "base_commit_sha": "547a814d9f3ac774a128d9f0193376ac0ea2993e",
+  "prompts": {},
+  "sessions": {
+    "s_f7899bef8ab5c8": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d5556ba6effea9XQu36Jkh7AOV",
+        "model": "DeepSeek-V4.1-Flash"
+      },
+      "human_author": "xuchengpeng <chuckxcp@qq.com>"
+    }
+  }
+}
