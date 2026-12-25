@@ -191,8 +191,6 @@
     (bg-search-rx-group-2 bg-red-subtle)
     (bg-search-rx-group-3 bg-magenta-subtle)
 
-    (fg-paren-match sky)
-
     (rainbow-0 red)
     (rainbow-1 peach)
     (rainbow-2 yellow)
@@ -237,21 +235,24 @@
              (bg-hl-line ,(funcall bl 'text 'base 0.10))
              (bg-paren-match ,(funcall c 'surface1))
              (bg-paren-expression ,(funcall c 'surface0))
+             (fg-paren-match ,(funcall c 'sky))
              (bg-region ,(funcall bl 'overlay2 'base 0.25))
              (bg-err ,(funcall bl 'red 'base 0.20))
              (bg-warning ,(funcall bl 'yellow 'base 0.20))
              (bg-info ,(funcall bl 'teal 'base 0.20))
              (magenta ,(funcall c 'mauve))
              (cyan ,(funcall c 'teal)))
-           (cl-loop for (name _base warmer cooler faint) in hues
+           (cl-loop for (name base warmer cooler faint) in hues
                     nconc `(
                             (,(intern (format "%s-warmer" name)) ,(funcall c warmer))
                             (,(intern (format "%s-cooler" name)) ,(funcall c cooler))
-                            (,(intern (format "%s-faint" name)) ,(funcall c faint))))
+                            (,(intern (format "%s-faint" name)) ,(funcall c faint))
+                            (,(intern (format "%s-intense" name)) ,(funcall c base))))
            (cl-loop for (name accent) in '((red red) (green green) (yellow yellow)
                                            (blue blue) (magenta mauve) (cyan teal))
                     nconc `((,(intern (format "bg-%s-intense" name)) ,(funcall bl accent 'base 0.30))
-                            (,(intern (format "bg-%s-subtle" name)) ,(funcall bl accent 'base 0.20))))
+                            (,(intern (format "bg-%s-subtle" name)) ,(funcall bl accent 'base 0.20))
+                            (,(intern (format "bg-%s-nuanced" name)) ,(funcall bl accent 'base 0.10))))
            (cl-loop for (name accent) in '((added green) (changed blue) (removed red))
                     nconc `((,(intern (format "bg-%s" name)) ,(funcall bl accent 'base 0.15))
                             (,(intern (format "bg-%s-faint" name)) ,(funcall bl accent 'base 0.10))
