@@ -1,0 +1,14 @@
+README.md
+  h_ed38e434fe4504 8-12,30-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "11.20.1",
+  "base_commit_sha": "6cf2ae72697855453b2285885db32883aeca649a",
+  "prompts": {},
+  "humans": {
+    "h_ed38e434fe4504": {
+      "author": "xucp <chuckxcp@qq.com>"
+    }
+  }
+}
