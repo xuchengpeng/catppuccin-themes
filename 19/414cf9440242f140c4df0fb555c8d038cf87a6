@@ -1,0 +1,27 @@
+README.md
+  s_f7899bef8ab5c8::t_49ed40732d17f1 8,10-18,23,33,35,37-42,45,47,55-56,66-67
+  h_ed38e434fe4504 19-21,43-44
+  s_f7899bef8ab5c8::t_097bf81c6ab4a1 46
+  h_ed38e434fe4504 22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "11.20.1",
+  "base_commit_sha": "19414cf9440242f140c4df0fb555c8d038cf87a6",
+  "prompts": {},
+  "humans": {
+    "h_ed38e434fe4504": {
+      "author": "xucp <chuckxcp@qq.com>"
+    }
+  },
+  "sessions": {
+    "s_f7899bef8ab5c8": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d5556ba6effea9XQu36Jkh7AOV",
+        "model": "DeepSeek-V4.1-Flash"
+      },
+      "human_author": null
+    }
+  }
+}
